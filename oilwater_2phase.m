@@ -86,7 +86,7 @@ for i=1:length(steps)
 # Well solutions
 wellSols = wellSol(:,1);
 
-for i = 1:numel(W)-1
+for i = 1:numel(W)
   Sw = cellfun(@(x) abs(x(i).Sw), wellSols);
   Wc = cellfun(@(x) abs(x(i).wcut), wellSols); # water cut  
   qOs = cellfun(@(x) abs(x(i).qOs), wellSols); # oil rate
